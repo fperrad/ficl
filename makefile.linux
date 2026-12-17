@@ -1,7 +1,7 @@
 # === Toolchain & flags ===
 # C11 required for static_assert, stdint.h, and dynamic arrays in data structures
-CC       = gcc
-CFLAGS   = -O2 -std=c11 -D_POSIX_C_SOURCE=200809L -Wall -Wextra -Wno-unused-result
+CC       = clang++ -Wc99-designator -Wno-deprecated -Wno-c++20-designator
+CFLAGS   = -O2 -D_POSIX_C_SOURCE=200809L -Wall -Wextra -Wno-unused-result -Wno-strict-aliasing
 DEPFLAGS = -MMD -MP
 
 LIB 	 = ar cr
